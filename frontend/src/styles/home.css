@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #f7fee7; /* very light green background */
+  color: #1f2937;
+}
+
+.container {
+  max-width: 400px;
+  margin: auto;
+  padding: 16px;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  color: #16a34a; /* strong green */
+  font-size: 2rem;
+}
+.header{
+    background-color: linear-gradient(180deg,#16a34a,#ca8a04);
+    /* liniar is not working */
+    border: 3px,solid,#e5aef6;
+    width: 100%;
+    z-index: 100;
+    border-radius: 8px;
+}
+
+/* Product image */
+.product-img {
+  width: 100%;
+  border-radius: 16px;
+  margin: 12px 0;
+  border: 3px solid #bbf7d0; /* soft green border */
+}
+
+/* Price */
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+  color: #ca8a04; /* warm yellow */
+  margin-left: 20%;
+}
+
+/* Sections */
+.section {
+  margin-left: 20%;
+  margin-top: 5%;
+}
+
+/* Size buttons */
+.sizes button {
+  margin-right: 8px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 10px;
+  background: #fef9c3; /* soft yellow */
+  color: #1f2937;
+  font-weight: 500;
+}
+
+.sizes .active {
+  background: #22c55e; /* green */
+  color: white;
+}
+
+/* Quantity */
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.qty button {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #31e971;
+  font-weight: bold;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 3%;
+}
+
+.form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 2px solid #bbf7d0;
+  outline: none;
+  color: rgb(244, 204, 247);
+  background-color: aliceblue;
+}
+
+.form input:focus {
+  border-color: #a78bfa; /* pastel purple */
+}
+
+/* Submit button */
+.submit {
+  background: linear-gradient(135deg, #22c55e, #eab308);
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  color: white;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+.submit:hover {
+  transform: scale(1.03);
+}
+
+/* Social link */
+.social {
+  display: block;
+  text-align: center;
+  margin-top: 12px;
+  color: #a78bfa; /* pastel purple accent */
+  text-decoration: none;
+  font-weight: 500;
+}
